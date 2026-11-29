@@ -1,0 +1,89 @@
+##modul
+import pygame
+pygame.init()
+
+## variable
+lebar_scene = 300
+tinggi_scene = 300
+judul_game = 'PIPOPIPO'
+warna_bg = (122, 135, 179)
+backg = "background.png"
+img_papan = ""
+img_bola = ""
+GAME_RUN = True
+GAME_FINISH = False
+
+##scene
+scene = pygame.display.set_mode((lebar_scene, tinggi_scene))
+pygame.display.set_caption(judul_game)
+fps = pygame.time.Clock()
+scene.fill(warna_bg)
+blkg = pygame.transform.scale(pygame.image.load(backg),
+        (lebar_scene, tinggi_scene))
+
+##msic
+
+##texts
+
+##class
+
+#sprite
+
+##loop
+while GAME_RUN:
+    #ev handler
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            GAME_RUN = False
+
+    #important
+    fps.tick(60)
+    pygame.display.update()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
